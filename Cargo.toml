@@ -1,0 +1,9 @@
+[package]
+name = "Whats-My-IP"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+iced = { version = "0.13.1" ,features = ["tokio"] }
+reqwest = "0.12.23"
+tokio = { version = "1.47.1", features = ["full"] }
